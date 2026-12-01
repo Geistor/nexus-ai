@@ -1,0 +1,9 @@
+{
+  "version": "v199_187_20",
+  "build": "runtime-continuity-incident-center",
+  "date": "2026-12-01",
+  "node": "20.x",
+  "entry": "server.js",
+  "notes": "Atomic versioned dashboard updates, bounded diagnostic jobs, deduplicated acknowledged incidents and measured runtime telemetry.",
+  "name": "adaptive-exit-ai-core-simulation-learning-microstructure"
+}
