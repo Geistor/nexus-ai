@@ -1,0 +1,9 @@
+{
+  "version": "v199_187_23",
+  "build": "regime-memory-durability-recovery",
+  "date": "2026-12-11",
+  "node": "24.x",
+  "entry": "server.js",
+  "notes": "Point-in-time scoped regime experience replay, verified model save readback, bounded recovery, accurate public market and local execution provenance.",
+  "name": "adaptive-exit-ai-core-simulation-learning-microstructure"
+}
