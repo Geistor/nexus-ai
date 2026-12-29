@@ -1,0 +1,9 @@
+{
+  "version": "v199_187_29",
+  "build": "queue-pressure-equity-audit",
+  "date": "2026-12-29",
+  "node": "24.x",
+  "entry": "server.js",
+  "notes": "Outbox pressure management, recovery receipts, scoped equity stress and chronological pattern evaluation.",
+  "name": "adaptive-exit-ai-core-simulation-learning-microstructure"
+}
